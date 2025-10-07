@@ -36,8 +36,8 @@ Live Project : https://shaadisync.vercel.app/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/theinfiniteprins/shaadiSync.git
-cd shaadiSync
+git clone https://github.com/pintu1238/ShadiSync.git
+cd ShadiSync
 ```
 
 ---
@@ -100,23 +100,3 @@ npm run dev
 > 💻 App runs at [http://localhost:5173](http://localhost:5173)
 
 
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-## 👨‍💻 Developers
-
-- [@theinfiniteprins](https://github.com/theinfiniteprins)
-- [@karangurjar16](https://github.com/karangurjar16)
-- [Jaimin-07](https://github.com/Jaimin-07)
-
----
-
-## 🙌 Contributions
-
-We welcome contributions!  
-Fork the repo, create a new branch, and submit a pull request 🚀
